@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PersonManagerApp/PersonManagerApp.csproj" />
+  <Project Path="ServiceClient/ServiceClient.csproj" Id="ffd4f6a1-664c-4de1-a7ff-5c7b7320d406" />
+  <Project Path="UnitTests/UnitTests.csproj" Id="ff97f5fe-0c39-4aae-84a4-251dbcbfe9ad" />
+</Solution>
